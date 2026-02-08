@@ -1,0 +1,3 @@
+/home/vivi/code/nn/out/Debug/CMakeFiles/mnist_app.dir
+/home/vivi/code/nn/out/Debug/CMakeFiles/edit_cache.dir
+/home/vivi/code/nn/out/Debug/CMakeFiles/rebuild_cache.dir

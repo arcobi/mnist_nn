@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/vivi/code/nn/out/Debug",
+  "command": "/usr/bin/c++  -I/home/vivi/code/nn/external/eigen -I/home/vivi/code/nn/include -g -std=gnu++20 -o CMakeFiles/mnist_app.dir/src/layer.cpp.o -c /home/vivi/code/nn/src/layer.cpp",
+  "file": "/home/vivi/code/nn/src/layer.cpp",
+  "output": "CMakeFiles/mnist_app.dir/src/layer.cpp.o"
+},
+{
+  "directory": "/home/vivi/code/nn/out/Debug",
+  "command": "/usr/bin/c++  -I/home/vivi/code/nn/external/eigen -I/home/vivi/code/nn/include -g -std=gnu++20 -o CMakeFiles/mnist_app.dir/src/main.cpp.o -c /home/vivi/code/nn/src/main.cpp",
+  "file": "/home/vivi/code/nn/src/main.cpp",
+  "output": "CMakeFiles/mnist_app.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/vivi/code/nn/out/Debug",
+  "command": "/usr/bin/c++  -I/home/vivi/code/nn/external/eigen -I/home/vivi/code/nn/include -g -std=gnu++20 -o CMakeFiles/mnist_app.dir/src/network.cpp.o -c /home/vivi/code/nn/src/network.cpp",
+  "file": "/home/vivi/code/nn/src/network.cpp",
+  "output": "CMakeFiles/mnist_app.dir/src/network.cpp.o"
+},
+{
+  "directory": "/home/vivi/code/nn/out/Debug",
+  "command": "/usr/bin/c++  -I/home/vivi/code/nn/external/eigen -I/home/vivi/code/nn/include -g -std=gnu++20 -o CMakeFiles/mnist_app.dir/src/utils.cpp.o -c /home/vivi/code/nn/src/utils.cpp",
+  "file": "/home/vivi/code/nn/src/utils.cpp",
+  "output": "CMakeFiles/mnist_app.dir/src/utils.cpp.o"
+}
+]
