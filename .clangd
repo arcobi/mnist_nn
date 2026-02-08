@@ -1,4 +1,0 @@
-CompileFlags:
-  Add: [-Iexternal/eigen]
-Index:
-  StandardLibrary: true

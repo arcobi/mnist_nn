@@ -1,1 +1,0 @@
-/usr/bin/c++ -g CMakeFiles/mnist_app.dir/src/layer.cpp.o CMakeFiles/mnist_app.dir/src/main.cpp.o CMakeFiles/mnist_app.dir/src/network.cpp.o CMakeFiles/mnist_app.dir/src/utils.cpp.o -o mnist_app 
