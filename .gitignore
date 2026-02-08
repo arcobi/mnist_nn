@@ -1,0 +1,25 @@
+# Build
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# Dependencies
+external/
+data/
+
+# IDE / tooling
+.cache/
+.clangd
+
+# Python
+.venv/
+__pycache__/
+
+# Generated outputs
+*.bin
+*.png
+train_loss.csv
